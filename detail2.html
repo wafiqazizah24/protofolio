@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Madika - Pramuka MAN 2 Kota Palu</title>
+	<link rel="stylesheet" href="css/bootstrap-grid.css" type="text/css">
+	<link rel="stylesheet" href="css/styles.css" type="text/css">
+	<link href="https://fonts.googleapis.com/css2?family=Inknut+Antiqua:wght@300;400;500;600;700;800;900&family=Montserrat:wght@300;400;600&display=swap" rel="stylesheet">
+	<style>
+		.project-container {
+			background-color: burlywood;
+			max-width: 1200px;
+			margin: 0 auto;
+		}
+		.breadcrumb {
+			padding: 40px 20px;
+			background-color: #7f81f8;
+			font-family: 'Montserrat', sans-serif;
+			font-size: 14px;
+			text-transform: uppercase;
+			letter-spacing: 1px;
+		}
+		.breadcrumb a {
+			color: black;
+			text-decoration: none;
+		}
+		.breadcrumb a:hover {
+			text-decoration: underline;
+		}
+
+		/* Slider Styles */
+		.project-slider {
+			position: relative;
+			width: 100%;
+			overflow: hidden;
+			margin-top: 40px;
+		}
+		.slider-container {
+			display: flex;
+			transition: transform 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+			width: 300%;
+		}
+		.slider-slide {
+			width: 33.33%;
+			flex-shrink: 0;
+		}
+		.slider-slide img {
+			width: 100%;
+			height: 500px;
+			object-fit: cover;
+		}
+		.slider-controls {
+			position: absolute;
+			bottom: 30px;
+			right: 30px;
+			display: flex;
+			gap: 15px;
+		}
+		.slider-dot {
+			width: 12px;
+			height: 12px;
+			border: 2px solid white;
+			border-radius: 50%;
+			cursor: pointer;
+			transition: all 0.3s;
+		}
+		.slider-dot:hover {
+			background-color: rgba(255,255,255,0.5);
+		}
+		.slider-toggle { display: none; }
+		#slide1:checked ~ .slider-container { transform: translateX(0); }
+		#slide2:checked ~ .slider-container { transform: translateX(-33.33%); }
+		#slide3:checked ~ .slider-container { transform: translateX(-66.66%); }
+		#slide1:checked ~ .slider-controls label[for="slide1"] { background: white; }
+		#slide2:checked ~ .slider-controls label[for="slide2"] { background: white; }
+		#slide3:checked ~ .slider-controls label[for="slide3"] { background: white; }
+
+		.row {
+			display: flex;
+			gap: 40px;
+			align-items: flex-start;
+		}
+		.col-sm { flex: 1; }
+	</style>
+</head>
+
+<body>
+	<nav>
+		<ul>
+			<li><a href="../index.html#contact">contact</a></li>
+			<li>works</li>
+			<li>expertience</li>
+			<li><a href="index.html"><strong>-Home-</strong></a></li>
+			<li><a href="profil.html">profil</a></li>
+			<li><a href="https://instagram.com/wafiqaziz4h" target="_blank">instagram</a></li>
+			<li>linkedin</li>
+		</ul>
+	</nav>
+
+	<div class="project-container">
+
+		<!-- HERO: gambar bersampingan dengan keterangan -->
+		<div style="display:flex; gap:20px; padding:30px; background-color:burlywood; align-items:center;">
+			<div style="flex:1;">
+				<img src="./img/Madika.jpeg" style="width:100%; height:350px; object-fit:cover; border-radius:4px;" alt="Madika Pramuka">
+				<figcaption style="font-size:11px; margin-top:8px; text-align:right; color:#555;">
+					Foto kegiatan Madika Scout
+				</figcaption>
+			</div>
+			<div style="flex:1; padding:20px;">
+				<h1 style="font-family:'Montserrat',sans-serif; font-size:36pt; line-height:1.2; margin-bottom:20px;">
+					Madika<br>Pramuka MAN 2<br>Kota Palu
+				</h1>
+				<p style="font-size:14px; line-height:1.8; color:#333;">
+					Madika adalah sebuah organisasi yang berada di lingkungan MAN 2 Kota Palu. Nama Madika diambil dari singkatan MAN 2 Ir.Juanda dan Dewi Satrika, dan disahkan pada tanggal 17 Mei 2017.
+				</p>
+				<p style="font-size:12px; margin-top:15px; color:#666;">
+					📍 MAN 2 Kota Palu, Sulawesi Tengah
+				</p>
+			</div>
+		</div>
+
+		<div class="breadcrumb">
+			<a href="../index.html">Home</a> / Madika
+		</div>
+
+		</section>
+
+		<!-- SECTION 2: Pengalaman -->
+		<section class="project" style="background-color:#f9f5f0;">
+			<div class="container">
+				<div class="row">
+					<div class="col-sm">
+						<h2>Pengalaman</h2>
+						<p>Cerita singkat pengalaman saya selama gabung di Madika Scout:</p>
+						<ul>
+							<li style="margin-bottom:10px;">
+								Awal gabung Madika saya hanya sebagai anggota biasa karena masih duduk di kelas X.
+							</li>
+							<li style="margin-bottom:10px;">
+								Ketika naik ke kelas XI, kami mengadakan event bernama <strong>"Madika Scout Event III"</strong> — di situlah awal mula semuanya berubah.
+							</li>
+							<li style="margin-bottom:10px;">
+								Mulai berani tampil di depan orang banyak, diamanahkan menjadi sekretaris kegiatan.
+							</li>
+							<li style="margin-bottom:10px;">
+								Kemampuan saya akhirnya diamanahkan menjadi <strong>Sekretaris Ambalan periode 2022–2023</strong>.
+							</li>
+						</ul>
+					</div>
+					<div class="col-sm">
+						<img src="./img/mugus.jpeg" alt="Dokumentasi Madika" style="width:100%; border-radius:4px;">
+						<figcaption style="font-size:11px; margin-top:8px; color:#555;">
+							Dokumentasi Pelaporan LPJ Madika Scout Periode 2022–2023
+						</figcaption>
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<!-- SECTION 3: Slider Dokumentasi -->
+		<section class="project bg-accent">
+			<div class="container">
+				<div class="row">
+					<div class="col-sm">
+						<h2></h2>
+						<div class="project-slider">
+							<input type="radio" name="slider" id="slide1" class="slider-toggle" checked>
+							<input type="radio" name="slider" id="slide2" class="slider-toggle">
+							<input type="radio" name="slider" id="slide3" class="slider-toggle">
+
+							<div class="slider-controls">
+								<label for="slide1" class="slider-dot"></label>
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+		</section>
+
+	</div>
+
+	<footer id="contact">
+		<h2>Interested in<br>
+			find me here<br>
+			<a href="https://Haiiiwafiqazizah.id">HaiiiWafiqazizah.id</a>
+		</h2>
+		<p>Pengalaman by Wafiq Azizah 2026</p>
+	</footer>
+</body>
+</html>

@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Portfolio - Wafiq Azizah</title>
+	<link rel="stylesheet" href="css/bootstrap-grid.css" type="text/css">
+	<link rel="stylesheet" href="css/styles.css" type="text/css">
+	<link href="https://fonts.googleapis.com/css2?family=Inknut+Antiqua:wght@300;400;500;600;700;800;900&family=Montserrat:wght@300;400;600&display=swap" rel="stylesheet">
+	<style>
+		* { box-sizing: border-box; }
+
+		body {
+			font-family: 'Montserrat', sans-serif;
+			margin: 0;
+			padding: 0;
+		}
+
+		/* NAV */
+		nav {
+			background-color: #DBEBF4;
+			position: fixed;
+			z-index: 100;
+			width: 100%;
+		}
+		nav ul {
+			margin: 0 auto;
+			text-align: center;
+			padding: 20px;
+			list-style: none;
+		}
+		nav ul li {
+			display: inline-block;
+			margin: 0 15px;
+			text-transform: uppercase;
+			letter-spacing: 1px;
+			font-size: 13px;
+		}
+		nav ul li a {
+			text-decoration: none;
+			color: black;
+		}
+		nav ul li a:hover { text-decoration: underline; }
+		li.empty {
+			width: 60px;
+			border-top: 1px solid black;
+			position: relative;
+			top: -5px;
+		}
+
+		/* HEADER */
+		header {
+			padding-top: 100px;
+			padding-bottom: 60px;
+			background-color: #f9f6f2;
+		}
+		.container {
+			max-width: 1100px;
+			margin: 0 auto;
+			padding: 0 40px;
+		}
+		.row {
+			display: flex;
+			gap: 60px;
+			align-items: center;
+		}
+		.col-sm { flex: 1; }
+
+		h1 {
+			font-family: 'Inknut Antiqua', serif;
+			font-size: 52px;
+			line-height: 1.2;
+			font-weight: 400;
+			margin: 0 0 24px 0;
+		}
+		h2 {
+			font-family: 'Inknut Antiqua', serif;
+			font-size: 26px;
+			font-weight: 400;
+			line-height: 1.3;
+			margin: 0 0 16px 0;
+		}
+		p {
+			font-size: 14px;
+			line-height: 1.8;
+			color: #444;
+			margin: 0 0 20px 0;
+		}
+		ul { padding: 0; margin: 0 0 24px 0; }
+		ul li {
+			list-style: none;
+			font-size: 14px;
+			margin: 8px 0;
+			color: #333;
+		}
+
+		/* FOTO PROFIL */
+		.intro-img {
+			width: 100%;
+			max-width: 380px;
+			height: 420px;
+			object-fit: cover;
+			object-position: top;
+			border-radius: 4px;
+			box-shadow: 4px 8px 30px rgba(0,0,0,0.12);
+			display: block;
+		}
+		figcaption {
+			font-size: 11px;
+			margin-top: 8px;
+			color: #888;
+		}
+
+		/* BUTTON */
+		.button {
+			border: 1px solid black;
+			font-size: 13px;
+			border-radius: 20px;
+			text-decoration: none;
+			color: black;
+			padding: 10px 24px;
+			display: inline-block;
+			transition: background 0.3s, color 0.3s;
+			font-family: 'Montserrat', sans-serif;
+		}
+		.button:hover { background: black; color: white; }
+
+		/* SKILL LIST */
+		.skill-list {
+			text-align: center;
+			font-family: 'Inknut Antiqua', serif;
+			font-size: 32px;
+			line-height: 1.7;
+			padding: 60px 40px;
+			margin: 0;
+			background-color: white;
+		}
+		.skill-list li { list-style: none; }
+
+		/* PROJECT SECTIONS */
+		.project {
+			padding: 60px 0;
+		}
+		.bg-accent { background-color: #DBEBF4; }
+
+		/* FOTO PROJECT — dikecilkan & rapi */
+		.project figure {
+			margin: 0;
+		}
+		.project figure img {
+			width: 100%;
+			max-height: 320px;
+			object-fit: cover;
+			border-radius: 4px;
+			display: block;
+		}
+		.project figcaption {
+			font-size: 11px;
+			margin-top: 8px;
+			color: #888;
+		}
+		.right-alignment { text-align: right; }
+
+		/* FOOTER */
+		footer {
+			text-align: center;
+			padding: 80px 40px;
+			background-color: #1a1a2e;
+			color: white;
+		}
+		footer h2 {
+			font-family: 'Inknut Antiqua', serif;
+			font-size: 36px;
+			font-weight: 400;
+			color: white;
+			margin-bottom: 20px;
+			line-height: 1.5;
+		}
+		footer h2 a {
+			color: #a8d8ea;
+			text-decoration: none;
+		}
+		footer h2 a:hover { text-decoration: underline; }
+		footer p {
+			font-size: 12px;
+			color: rgba(255,255,255,0.4);
+			margin-top: 30px;
+		}
+	</style>
+</head>
+
+<body>
+
+	<nav>
+		<ul>
+			<li><a href="#contact">contact</a></li>
+			<li><a href="#pengalaman">works</a></li>
+			<li>expertience</li>
+			<li class="empty"></li>
+			<li><a href="profil.html">profil</a></li>
+			<li><a href="https://www.instagram.com/wafiqaziz4h" target="_blank">instagram</a></li>
+			<li>linkedin</li>
+		</ul>
+	</nav>
+
+	<!-- HEADER -->
+	<header>
+		<div class="container">
+			<div class="row">
+				<div class="col-sm">
+					<h1>Hai,<br>Wafiq Azizah.</h1>
+					<ul>
+						<li>_ Beginner Linux User</li>
+						<li>_ Graduated from MAN 2 Kota Palu</li>
+						<li>_ Graduated from SMP Alkhairaat 1 Palu</li>
+						<li>_ Graduated from SDN 1 Tinggede</li>
+						<li>_ Class Informatika C</li>
+					</ul>
+					<a href="profil.html" class="button">View My Profile</a>
+				</div>
+				<div class="col-sm" style="text-align:center;">
+					<figure>
+						<img src="img/wafiq.jpeg" class="intro-img" alt="Wafiq Azizah">
+						<figcaption>Photo taken by me, 3 years ago</figcaption>
+					</figure>
+				</div>
+			</div>
+		</div>
+	</header>
+
+	<!-- PENGALAMAN LIST -->
+	<section id="pengalaman">
+		<ul class="skill-list">
+			<li>Madika — Pramuka MAN 2 Kota Palu</li>
+			<li>Rangers — Pramuka SMP Alkhairaat 1 Palu</li>
+			<li>Artala — Pramuka SMPN 6 Sigi</li>
+			<li>Jurusan Pendidikan Agama Islam</li>
+		</ul>
+	</section>
+
+	<!-- PROJECT 1: Madika -->
+	<section class="project bg-accent">
+		<div class="container">
+			<div class="row">
+				<div class="col-sm">
+					<figure>
+						<img src="img/Madika.jpeg" alt="Madika Pramuka MAN 2">
+						<figcaption class="right-alignment">This photo is from my phone</figcaption>
+					</figure>
+				</div>
+				<div class="col-sm">
+					<h2>Madika<br>Pramuka MAN 2 Kota Palu</h2>
+					<p>Pramuka MAN 2 Kota Palu adalah tempat dimana saya mengenal kembali yang namanya Pramuka dan menemukan rumah kedua bersama teman-teman terbaik.</p>
+					<a href="detail1.html" class="button">Read More</a>
+				</div>
+			</div>
+		</div>
+	</section>
+
+	<!-- PROJECT 2: Rangers -->
+	<section class="project">
+		<div class="container">
+			<div class="row">
+				<div class="col-sm right-alignment">
+					<h2>Rangers<br>Pramuka SMP Alkhairaat 1 Palu</h2>
+					<p>Pramuka SMP Alkhairaat 1 Palu adalah rumah bagi saya setelah lulus dari Pramuka MAN 2 Kota Palu. Disinilah saya merasakan bagaimana belajar sekaligus melatih adik-adik.</p>
+					<a href="detail2.html" class="button">Read More</a>
+				</div>
+				<div class="col-sm">
+					<figure>
+						<img src="img/Rangers.jpeg" alt="Rangers Scout">
+						<figcaption>This photo is from activity RSCI VII</figcaption>
+					</figure>
+				</div>
+			</div>
+		</div>
+	</section>
+
+	<!-- PROJECT 3: Artala -->
+	<section class="project bg-accent">
+		<div class="container">
+			<div class="row">
+				<div class="col-sm">
+					<figure>
+						<img src="img/SMPN 6 Sigi.jpeg" alt="Artala SMPN 6 Sigi">
+						<figcaption class="right-alignment">This photo is my first activity with Artala</figcaption>
+					</figure>
+				</div>
+				<div class="col-sm">
+					<h2>Artala<br>Pramuka SMPN 6 Sigi</h2>
+					<p>Pramuka SMPN 6 Sigi adalah tempat baru buat saya untuk membagi ilmu pramuka kepada adik-adik yang berada di gugus depan tersebut.</p>
+					<a href="detail3.html" class="button">Read More</a>
+				</div>
+			</div>
+		</div>
+	</section>
+
+	<!-- PROJECT 4: Tarbiyah PAI -->
+	<section class="project">
+		<div class="container">
+			<div class="row">
+				<div class="col-sm right-alignment">
+					<h2>Tarbiyah<br>Pendidikan Agama Islam</h2>
+					<p>Jurusan ini adalah tempat pertama saya menempuh dunia perkuliahan sebelum masuk di jurusan Informatika.</p>
+					<a href="detail4.html" class="button">Read More</a>
+				</div>
+				<div class="col-sm">
+					<figure>
+						<img src="img/PAI.jpeg" alt="Pendidikan Agama Islam">
+						<figcaption>Photos of the first and last activities in Department PAI</figcaption>
+					</figure>
+				</div>
+			</div>
+		</div>
+	</section>
+
+	<footer id="contact">
+		<h2>any questions?<br>
+			find me here<br>
+			<a href="mailto:Haiiiwafiqazizah150@gmail.com">Haiiiwafiqazizah150@gmail.com</a>
+		</h2>
+		<p>Made with ❤️ — Wafiq Azizah 2026</p>
+	</footer>
+
+</body>
+</html>

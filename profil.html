@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Form Profil - Wafiq Azizah</title>
+	<link rel="stylesheet" href="css/bootstrap-grid.css" type="text/css">
+	<link rel="stylesheet" href="css/styles.css" type="text/css">
+	<link href="https://fonts.googleapis.com/css2?family=Inknut+Antiqua:wght@300;400;500;600;700;800;900&family=Montserrat:wght@300;400;600&display=swap" rel="stylesheet">
+	<style>
+		* { box-sizing: border-box; }
+
+		body {
+			font-family: 'Montserrat', sans-serif;
+			margin: 0;
+			padding: 0;
+			background-color: #f9f6f2;
+		}
+
+		/* NAV */
+		nav {
+			background-color: #DBEBF4;
+			width: 100%;
+			border-bottom: 1px solid #cce0ee;
+		}
+		nav ul {
+			margin: 0 auto;
+			text-align: center;
+			padding: 20px;
+			list-style: none;
+		}
+		nav ul li {
+			display: inline-block;
+			margin: 0 15px;
+			text-transform: uppercase;
+			letter-spacing: 1px;
+			font-size: 13px;
+		}
+		nav ul li a {
+			text-decoration: none;
+			color: black;
+		}
+		nav ul li a:hover { text-decoration: underline; }
+		li.empty {
+			width: 60px;
+			border-top: 1px solid black;
+			position: relative;
+			top: -5px;
+		}
+
+		/* HERO */
+		.page-hero {
+			background-color: #DBEBF4;
+			padding: 60px 40px 40px;
+			text-align: center;
+		}
+		.page-hero h1 {
+			font-family: 'Inknut Antiqua', serif;
+			font-size: 42px;
+			font-weight: 600;
+			margin: 0 0 12px 0;
+			color: #1a1a2e;
+		}
+		.page-hero p {
+			font-size: 14px;
+			color: #555;
+			max-width: 500px;
+			margin: 0 auto;
+			line-height: 1.8;
+		}
+
+		/* FORM CONTAINER */
+		.form-wrap {
+			max-width: 900px;
+			margin: 40px auto 80px;
+			padding: 0 40px;
+		}
+
+		/* PROFIL PREVIEW CARD */
+		.profil-preview {
+			display: flex;
+			gap: 40px;
+			align-items: center;
+			background: white;
+			border: 1px solid #e5e5e5;
+			padding: 40px;
+			margin-bottom: 30px;
+			border-radius: 4px;
+		}
+		.profil-preview img {
+			width: 120px;
+			height: 120px;
+			object-fit: cover;
+			object-position: top;
+			border-radius: 50%;
+			border: 3px solid #DBEBF4;
+			flex-shrink: 0;
+		}
+		.profil-preview-info h2 {
+			font-family: 'Inknut Antiqua', serif;
+			font-size: 22px;
+			margin: 0 0 6px 0;
+			color: #1a1a2e;
+		}
+		.profil-preview-info p {
+			font-size: 13px;
+			color: #777;
+			margin: 0 0 10px 0;
+			line-height: 1.6;
+		}
+		.profil-preview-info .tags {
+			display: flex;
+			flex-wrap: wrap;
+			gap: 8px;
+		}
+		.profil-preview-info .tag {
+			background: #DBEBF4;
+			color: #1a3a5c;
+			font-size: 11px;
+			padding: 4px 12px;
+			border-radius: 2px;
+			font-family: 'Montserrat', sans-serif;
+		}
+
+		/* FORM CARD */
+		.form-card {
+			background: white;
+			padding: 50px;
+			border: 1px solid #e5e5e5;
+			border-radius: 4px;
+		}
+		.form-card h3 {
+			font-family: 'Inknut Antiqua', serif;
+			font-size: 18px;
+			font-weight: 600;
+			margin: 0 0 30px 0;
+			color: #1a1a2e;
+			padding-bottom: 15px;
+			border-bottom: 2px solid #DBEBF4;
+		}
+		.form-row {
+			display: flex;
+			gap: 30px;
+		}
+		.form-group {
+			flex: 1;
+			margin-bottom: 24px;
+		}
+		label {
+			font-family: 'Montserrat', sans-serif;
+			font-weight: 600;
+			text-transform: uppercase;
+			font-size: 11px;
+			letter-spacing: 1px;
+			display: block;
+			margin-bottom: 8px;
+			color: #333;
+		}
+		input, textarea, select {
+			width: 100%;
+			padding: 14px 16px;
+			border: 1px solid #ddd;
+			font-family: 'Montserrat', sans-serif;
+			font-size: 14px;
+			outline: none;
+			transition: border-color 0.3s;
+			background: #fafafa;
+			border-radius: 2px;
+		}
+		input:focus, textarea:focus, select:focus {
+			border-color: #7f81f8;
+			background: white;
+		}
+		textarea { resize: vertical; }
+
+		/* DIVIDER */
+		.divider {
+			border: none;
+			border-top: 1px solid #eee;
+			margin: 10px 0 30px;
+		}
+
+		/* BUTTON */
+		.button {
+			border: 1px solid black;
+			font-size: 13px;
+			border-radius: 20px;
+			text-decoration: none;
+			color: black;
+			padding: 12px 30px;
+			display: inline-block;
+			transition: background 0.3s, color 0.3s;
+			font-family: 'Montserrat', sans-serif;
+			cursor: pointer;
+			background: white;
+			margin-top: 10px;
+		}
+		.button:hover { background: black; color: white; }
+		.button-primary {
+			background: #1a1a2e;
+			color: white;
+			border-color: #1a1a2e;
+		}
+		.button-primary:hover { background: #7f81f8; border-color: #7f81f8; }
+
+		/* FOOTER */
+		footer {
+			text-align: center;
+			padding: 80px 40px;
+			background-color: #1a1a2e;
+			color: white;
+		}
+		footer h2 {
+			font-family: 'Inknut Antiqua', serif;
+			font-size: 32px;
+			font-weight: 400;
+			color: white;
+			margin-bottom: 20px;
+			line-height: 1.5;
+		}
+		footer h2 a {
+			color: #a8d8ea;
+			text-decoration: none;
+		}
+		footer h2 a:hover { text-decoration: underline; }
+		footer p {
+			font-size: 12px;
+			color: rgba(255,255,255,0.4);
+			margin-top: 30px;
+		}
+	</style>
+</head>
+<body>
+
+	<nav>
+		<ul>
+			<li><a href="index.html#contact">contact</a></li>
+			<li><a href="index.html#pengalaman">works</a></li>
+			<li>expertience</li>
+			<li class="empty"></li>
+			<li><a href="profil.html">profil</a></li>
+			<li><a href="https://www.instagram.com/wafiqaziz4h" target="_blank">instagram</a></li>
+			<li>linkedin</li>
+		</ul>
+	</nav>
+
+	<!-- HERO -->
+	<div class="page-hero">
+		<h1>Personal Identity</h1>
+		<p>Isi data diri kamu di bawah ini untuk melihat pratinjau profil yang telah dirancang.</p>
+	</div>
+
+	<div class="form-wrap">
+
+		<!-- PREVIEW CARD -->
+		<div class="profil-preview">
+			<img src="img/wafiq.jpeg" alt="Wafiq Azizah">
+			<div class="profil-preview-info">
+				<h2>Wafiq Azizah</h2>
+				<p>Informatics Student · UIN Datokarama Palu · Central Sulawesi</p>
+				<div class="tags">
+					<span class="tag">Linux Beginner</span>
+					<span class="tag">Pramuka</span>
+					<span class="tag">Informatika C</span>
+					<span class="tag">Palu, Sulawesi Tengah</span>
+				</div>
+			</div>
+		</div>
+
+		<!-- FORM -->
+		<div class="form-card">
+			<h3>Data Diri</h3>
+			<form id="profilForm">
+
+				<!-- Baris 1 -->
+				<div class="form-row">
+					<div class="form-group">
+						<label for="nim">NIM / Student ID</label>
+						<input type="text" id="nim" name="nim" placeholder="236250096" required>
+					</div>
+					<div class="form-group">
+						<label for="nama">Nama Lengkap</label>
+						<input type="text" id="nama" name="nama" value="Wafiq Azizah" required>
+					</div>
+				</div>
+
+				<!-- Baris 2 -->
+				<div class="form-row">
+					<div class="form-group">
+						<label for="jurusan">Jurusan</label>
+						<input type="text" id="jurusan" name="jurusan" value="Informatika C" required>
+					</div>
+					<div class="form-group">
+						<label for="universitas">Universitas</label>
+						<input type="text" id="universitas" name="universitas" value="UIN Datokarama Palu" required>
+					</div>
+				</div>
+
+				<hr class="divider">
+				<h3>Informasi Tambahan</h3>
+
+				<!-- Bio -->
+				<div class="form-group">
+					<label for="bio">Bio / Deskripsi Diri</label>
+					<textarea id="bio" name="bio" rows="4" placeholder="Ceritakan sedikit tentang dirimu...">Mahasiswa Informatika di UIN Datokarama Palu yang tertarik dengan dunia teknologi, kepramukaan, dan pengembangan diri.</textarea>
+				</div>
+
+				<!-- Baris 3 -->
+				<div class="form-row">
+					<div class="form-group">
+						<label for="hobi">Hobi / Keahlian</label>
+						<input type="text" id="hobi" name="hobi" value="Linux, Pramuka, Desain" required>
+					</div>
+					<div class="form-group">
+						<label for="asal">Asal Daerah</label>
+						<input type="text" id="asal" name="asal" value="Palu, Sulawesi Tengah" required>
+					</div>
+				</div>
+
+				<!-- Baris 4 -->
+				<div class="form-row">
+					<div class="form-group">
+						<label for="instagram">Instagram</label>
+						<input type="text" id="instagram" name="instagram" value="wafiqaziz4h" required>
+					</div>
+					<div class="form-group">
+						<label for="email">Email</label>
+						<input type="email" id="email" name="email" value="Haiiiwafiqazizah150@gmail.com" required>
+					</div>
+				</div>
+
+				<!-- Pengalaman -->
+				<div class="form-group">
+					<label for="pengalaman">Pengalaman Organisasi</label>
+					<textarea id="pengalaman" name="pengalaman" rows="4" placeholder="Tulis pengalaman organisasi kamu...">Madika (Pramuka MAN 2 Kota Palu), Rangers (Pramuka SMP Alkhairaat 1 Palu), Artala (Pramuka SMPN 6 Sigi), Jurusan Pendidikan Agama Islam</textarea>
+				</div>
+
+				<div style="display:flex; gap:16px; margin-top:10px;">
+					<button type="submit" class="button button-primary">Simpan Profil</button>
+					<a href="profil.html" class="button">Lihat Profil</a>
+				</div>
+
+			</form>
+		</div>
+
+	</div>
+
+	<footer id="contact">
+		<h2>any questions?<br>
+			find me here<br>
+			<a href="mailto:Haiiiwafiqazizah150@gmail.com">Haiiiwafiqazizah150@gmail.com</a>
+		</h2>
+		<p>Made with ❤️ — Wafiq Azizah 2026</p>
+	</footer>
+
+</body>
+</html>

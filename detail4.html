@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Tarbiyah - Pendidikan Agama Islam</title>
+	<link rel="stylesheet" href="css/bootstrap-grid.css" type="text/css">
+	<link rel="stylesheet" href="css/styles.css" type="text/css">
+	<link href="https://fonts.googleapis.com/css2?family=Inknut+Antiqua:wght@300;400;500;600;700;800;900&family=Montserrat:wght@300;400;600&display=swap" rel="stylesheet">
+	<style>
+		* { box-sizing: border-box; }
+
+		.project-container {
+			background-color: burlywood;
+			max-width: 1200px;
+			margin: 0 auto;
+		}
+		.breadcrumb {
+			padding: 20px 30px;
+			background-color: #7f81f8;
+			font-family: 'Montserrat', sans-serif;
+			font-size: 13px;
+			text-transform: uppercase;
+			letter-spacing: 1px;
+		}
+		.breadcrumb a {
+			color: black;
+			text-decoration: none;
+		}
+		.breadcrumb a:hover { text-decoration: underline; }
+
+		/* HERO */
+		.hero-wrap {
+			display: flex;
+			align-items: stretch;
+		}
+		.hero-wrap .hero-img {
+			flex: 1;
+		}
+		.hero-wrap .hero-img img {
+			width: 100%;
+			height: 380px;
+			object-fit: cover;
+			display: block;
+		}
+		.hero-wrap .hero-text {
+			flex: 1;
+			background-color: #5c3d1e;
+			color: white;
+			padding: 40px;
+			display: flex;
+			flex-direction: column;
+			justify-content: center;
+		}
+		.hero-wrap .hero-text h1 {
+			font-family: 'Montserrat', sans-serif;
+			font-size: 30pt;
+			line-height: 1.2;
+			margin: 0 0 20px 0;
+			font-weight: 600;
+		}
+		.hero-wrap .hero-text p {
+			font-family: 'Montserrat', sans-serif;
+			font-size: 13px;
+			line-height: 1.9;
+			color: rgba(255,255,255,0.85);
+			margin: 0 0 15px 0;
+		}
+		.hero-wrap .hero-text .loc {
+			font-size: 12px;
+			color: rgba(255,255,255,0.55);
+		}
+
+		/* SECTION BERSAMPINGAN */
+		.section-side {
+			display: flex;
+			gap: 40px;
+			align-items: flex-start;
+			padding: 50px;
+		}
+		.section-side.reverse { flex-direction: row-reverse; }
+		.bg-light-warm { background-color: #f5ede3; }
+
+		.side-img { flex: 1; }
+		.side-img img {
+			width: 100%;
+			border-radius: 4px;
+			display: block;
+		}
+		.side-img figcaption {
+			font-size: 11px;
+			margin-top: 8px;
+			color: #555;
+			text-align: right;
+			font-family: 'Montserrat', sans-serif;
+		}
+
+		.side-text { flex: 1; }
+		.side-text h2 {
+			margin-top: 0;
+			font-family: 'Inknut Antiqua', serif;
+		}
+		.side-text p {
+			font-family: 'Montserrat', sans-serif;
+			font-size: 14px;
+			line-height: 1.8;
+		}
+		.side-text ul { padding-left: 0; }
+		.side-text ul li {
+			list-style: none;
+			padding-left: 18px;
+			position: relative;
+			margin-bottom: 10px;
+			font-size: 14px;
+			line-height: 1.8;
+			font-family: 'Montserrat', sans-serif;
+		}
+		.side-text ul li::before {
+			content: '—';
+			position: absolute;
+			left: 0;
+			color: #7f81f8;
+		}
+
+		/* SLIDER */
+		.slider-wrap {
+			padding: 50px;
+			background-color: burlywood;
+		}
+		.slider-wrap h2 {
+			font-family: 'Inknut Antiqua', serif;
+			margin-top: 0;
+			margin-bottom: 20px;
+		}
+		.project-slider {
+			position: relative;
+			width: 100%;
+			overflow: hidden;
+		}
+		.slider-container {
+			display: flex;
+			transition: transform 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+			width: 300%;
+		}
+		.slider-slide {
+			width: 33.33%;
+			flex-shrink: 0;
+		}
+		.slider-slide img {
+			width: 100%;
+			height: 500px;
+			object-fit: cover;
+			display: block;
+		}
+		.slider-controls {
+			position: absolute;
+			bottom: 20px;
+			right: 20px;
+			display: flex;
+			gap: 12px;
+		}
+		.slider-dot {
+			width: 12px;
+			height: 12px;
+			border: 2px solid white;
+			border-radius: 50%;
+			cursor: pointer;
+			transition: background 0.3s;
+		}
+		.slider-dot:hover { background: rgba(255,255,255,0.5); }
+		.slider-toggle { display: none; }
+		#slide1:checked ~ .slider-container { transform: translateX(0); }
+		#slide2:checked ~ .slider-container { transform: translateX(-33.33%); }
+		#slide3:checked ~ .slider-container { transform: translateX(-66.66%); }
+		#slide1:checked ~ .slider-controls label[for="slide1"] { background: white; }
+		#slide2:checked ~ .slider-controls label[for="slide2"] { background: white; }
+		#slide3:checked ~ .slider-controls label[for="slide3"] { background: white; }
+	</style>
+</head>
+
+<body>
+	<nav>
+		<ul>
+			<li><a href="../index.html#contact">contact</a></li>
+			<li>works</li>
+			<li>expertience</li>
+			<li><a href="index.html"><strong>-Home-</strong></a></li>
+			<li><a href="profil.html">profil</a></li>
+			<li><a href="https://instagram.com/wafiqaziz4h" target="_blank">instagram</a></li>
+			<li>linkedin</li>
+		</ul>
+	</nav>
+
+	<div class="project-container">
+
+		<!-- HERO -->
+		<div class="hero-wrap">
+			<div class="hero-img">
+				<img src="./img/PAI.jpeg" alt="Pendidikan Agama Islam">
+			</div>
+			<div class="hero-text">
+				<h1>Tarbiyah<br>Pendidikan<br>Agama Islam</h1>
+				<p>Tempat pertama saya merasakan dunia perkuliahan dengan begitu banyak teman yang hebat-hebat.</p>
+				<span class="loc">📍 UIN Datokarama Palu, Sulawesi Tengah</span>
+			</div>
+		</div>
+
+		<div class="breadcrumb">
+			<a href="../index.html">Home</a> / Tarbiyah PAI
+		</div>
+
+		<!-- SECTION 1: Tentang PAI -->
+		<div class="section-side">
+			<div class="side-img">
+				<img src="./img/tarbiyah1.jpeg" alt="Kegiatan PAI">
+				<figcaption>Foto kegiatan pertama dan terakhir di jurusan PAI</figcaption>
+			</div>
+			<div class="side-text">
+				<h2>Pendidikan Agama Islam</h2>
+				<p>Disinilah tempat pertama saya merasakan dunia perkuliahan dengan begitu banyak teman yang hebat-hebat. Walaupun jurusan ini sudah tidak bersama saya lagi, tetapi saya tetap akan menganggap mereka sebagai keluarga saya.</p>
+				<p style="font-style:italic; color:#5c3d1e;">missyou Teman PAI ku 🤍</p>
+			</div>
+		</div>
+
+		<!-- SECTION 2: Sahabat -->
+		<div class="section-side reverse bg-light-warm">
+			<div class="side-img">
+				<img src="./img/Besti.jpeg" alt="Heaven's Angel">
+				<figcaption>Heaven's Angel — sahabat terbaik</figcaption>
+			</div>
+			<div class="side-text">
+				<h2>Sahabat Saya</h2>
+				<p>Heaven's Angel — mereka bukan sekadar teman, tapi keluarga yang selalu ada.</p>
+				<ul>
+					<li>HatiNurani</li>
+					<li>Revalina Amanda Putri</li>
+					<li>Rashelya</li>
+					<li>Wafiq Azizah</li>
+				</ul>
+			</div>
+		</div>
+
+				<div class="slider-controls">
+					<label for="slide1" class="slider-dot"></label>
+					<label for="slide2" class="slider-dot"></label>
+					<label for="slide3" class="slider-dot"></label>
+				</div>
+			</div>
+		</div>
+
+	</div>
+
+	<footer id="contact">
+		<h2>Interested in<br>
+			find me here<br>
+			<a href="https://Haiiiwafiqazizah.id">HaiiiWafiqazizah.id</a>
+		</h2>
+		<p>Pengalaman by Wafiq Azizah 2026</p>
+	</footer>
+</body>
+</html>

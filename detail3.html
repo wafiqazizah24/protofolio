@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Artala - Pramuka SMPN 6 Sigi</title>
+	<link rel="stylesheet" href="css/bootstrap-grid.css" type="text/css">
+	<link rel="stylesheet" href="css/styles.css" type="text/css">
+	<link href="https://fonts.googleapis.com/css2?family=Inknut+Antiqua:wght@300;400;500;600;700;800;900&family=Montserrat:wght@300;400;600&display=swap" rel="stylesheet">
+	<style>
+		.project-container {
+			background-color: burlywood;
+			max-width: 1200px;
+			margin: 0 auto;
+		}
+		.breadcrumb {
+			padding: 20px 30px;
+			background-color: #7f81f8;
+			font-family: 'Montserrat', sans-serif;
+			font-size: 13px;
+			text-transform: uppercase;
+			letter-spacing: 1px;
+		}
+		.breadcrumb a {
+			color: black;
+			text-decoration: none;
+		}
+		.breadcrumb a:hover {
+			text-decoration: underline;
+		}
+		.hero-wrap {
+			display: flex;
+			gap: 0;
+			align-items: stretch;
+		}
+		.hero-wrap .hero-img {
+			flex: 1;
+		}
+		.hero-wrap .hero-img img {
+			width: 100%;
+			height: 380px;
+			object-fit: cover;
+			display: block;
+		}
+		.hero-wrap .hero-text {
+			flex: 1;
+			background-color: #5c3d1e;
+			color: white;
+			padding: 40px;
+			display: flex;
+			flex-direction: column;
+			justify-content: center;
+		}
+		.hero-wrap .hero-text h1 {
+			font-family: 'Montserrat', sans-serif;
+			font-size: 32pt;
+			line-height: 1.2;
+			margin: 0 0 20px 0;
+			font-weight: 600;
+		}
+		.hero-wrap .hero-text p {
+			font-family: 'Montserrat', sans-serif;
+			font-size: 13px;
+			line-height: 1.9;
+			color: rgba(255,255,255,0.85);
+			margin: 0 0 15px 0;
+		}
+		.hero-wrap .hero-text .loc {
+			font-size: 12px;
+			color: rgba(255,255,255,0.55);
+		}
+		.section-side {
+			display: flex;
+			gap: 40px;
+			align-items: flex-start;
+			padding: 50px;
+		}
+		.section-side .side-img {
+			flex: 1;
+		}
+		.section-side .side-img img {
+			width: 100%;
+			border-radius: 4px;
+			display: block;
+		}
+		.section-side .side-img figcaption {
+			font-size: 11px;
+			margin-top: 8px;
+			color: #555;
+			text-align: right;
+		}
+		.section-side .side-text {
+			flex: 1;
+		}
+		.section-side .side-text h2 {
+			margin-top: 0;
+		}
+		.section-side .side-text ul {
+			padding-left: 0;
+		}
+		.section-side .side-text ul li {
+			list-style: none;
+			padding-left: 18px;
+			position: relative;
+			margin-bottom: 10px;
+			font-size: 14px;
+			line-height: 1.8;
+		}
+		.section-side .side-text ul li::before {
+			content: '—';
+			position: absolute;
+			left: 0;
+			color: #7f81f8;
+		}
+		.bg-light-warm {
+			background-color: #f5ede3;
+		}
+		/* Slider */
+		.project-slider {
+			position: relative;
+			width: 100%;
+			overflow: hidden;
+			margin-top: 20px;
+		}
+		.slider-container {
+			display: flex;
+			transition: transform 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+			width: 300%;
+		}
+		.slider-slide {
+			width: 33.33%;
+			flex-shrink: 0;
+		}
+		.slider-slide img {
+			width: 100%;
+			height: 500px;
+			object-fit: cover;
+			display: block;
+		}
+		.slider-controls {
+			position: absolute;
+			bottom: 20px;
+			right: 20px;
+			display: flex;
+			gap: 12px;
+		}
+		.slider-dot {
+			width: 12px;
+			height: 12px;
+			border: 2px solid white;
+			border-radius: 50%;
+			cursor: pointer;
+			transition: background 0.3s;
+		}
+		.slider-dot:hover { background: rgba(255,255,255,0.5); }
+		.slider-toggle { display: none; }
+		#slide1:checked ~ .slider-container { transform: translateX(0); }
+		#slide2:checked ~ .slider-container { transform: translateX(-33.33%); }
+		#slide3:checked ~ .slider-container { transform: translateX(-66.66%); }
+		#slide1:checked ~ .slider-controls label[for="slide1"] { background: white; }
+		#slide2:checked ~ .slider-controls label[for="slide2"] { background: white; }
+		#slide3:checked ~ .slider-controls label[for="slide3"] { background: white; }
+	</style>
+</head>
+
+<body>
+	<nav>
+		<ul>
+			<li><a href="../index.html#contact">contact</a></li>
+			<li>works</li>
+			<li>expertience</li>
+			<li><a href="index.html"><strong>-Home-</strong></a></li>
+			<li><a href="profil.html">profil</a></li>
+			<li><a href="https://instagram.com/wafiqaziz4h" target="_blank">instagram</a></li>
+			<li>linkedin</li>
+		</ul>
+	</nav>
+
+	<div class="project-container">
+
+		<!-- HERO: gambar bersampingan keterangan -->
+		<div class="hero-wrap">
+			<div class="hero-img">
+				<img src="./img/SMPN 6 Sigi.jpeg" alt="Pramuka SMPN 6 Sigi">
+			</div>
+			<div class="hero-text">
+				<h1>Artala<br>Pramuka SMPN 6 Sigi</h1>
+				<p>Tempat baru untuk berbagi ilmu pramuka kepada adik-adik yang berada di SMPN 6 Sigi. Sebuah pengalaman mengajarkan dan membimbing generasi pramuka berikutnya.</p>
+				<span class="loc">📍 SMPN 6 Sigi, Sulawesi Tengah</span>
+			</div>
+		</div>
+
+		<div class="breadcrumb">
+			<a href="../index.html">Home</a> / Artala
+		</div>
+
+		<!-- SECTION 2: Pengalaman -->
+		<div class="section-side bg-light-warm">
+			<div class="side-text">
+				<h2>Pengalaman</h2>
+				<p>Cerita awal Pramuka SMPN 6 Sigi:</p>
+				<ul>
+					<li>Pengalaman pertama bagi mereka merasakan yang namanya perlombaan membuat mereka merasa senang dan antusias.</li>
+					<li>Menjadi pembimbing dan berbagi ilmu kepramukaan kepada adik-adik di gugus depan tersebut.</li>
+					<li>Melihat semangat adik-adik dalam belajar dan berkembang menjadi motivasi terbesar.</li>
+				</ul>
+			</div>
+			<div class="side-img">
+				<img src="./img/Artala.jpeg" alt="Kegiatan Artala">
+				<figcaption>Dokumentasi kegiatan Api Unggun</figcaption>
+			</div>
+		</div>
+
+				<div class="slider-controls">
+					<label for="slide1" class="slider-dot"></label>
+					<label for="slide2" class="slider-dot"></label>
+					<label for="slide3" class="slider-dot"></label>
+				</div>
+			</div>
+		</div>
+
+	</div>
+
+	<footer id="contact">
+		<h2>Interested in<br>
+			find me here<br>
+			<a href="https://Haiiiwafiqazizah.id">HaiiiWafiqazizah.id</a>
+		</h2>
+		<p>Pengalaman by Wafiq Azizah 2026</p>
+	</footer>
+</body>
+</html>
